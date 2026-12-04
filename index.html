@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secondary School Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="app-header">
+      <h1>🎓 Secondary School Quiz</h1>
+      <p class="subtitle">Test your knowledge across core secondary subjects</p>
+    </header>
+
+    <!-- Welcome / Subject Selection Screen -->
+    <section id="w" class="card">
+      <h2>Choose a Subject</h2>
+      <p>Select a subject below and answer each question before the 15-second timer runs out.</p>
+      <div class="row">
+        <select id="c" aria-label="Select Subject"></select>
+        <button id="st" class="btn primary">Start Quiz</button>
+      </div>
+    </section>
+
+    <!-- Quiz Screen -->
+    <section id="q" class="card" hidden>
+      <div class="status-bar">
+        <span id="pg" class="badge">Question 1/5</span>
+        <span class="badge">Score: <b id="sc">0</b></span>
+        <span class="badge timer">⏱ <b id="tm">15</b>s</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="bar" class="progress-fill"></div>
+      </div>
+
+      <h2 id="qt" class="question-text"></h2>
+      <div id="op" class="grid"></div>
+    </section>
+
+    <!-- Result Screen -->
+    <section id="r" class="card result-card" hidden>
+      <div id="emoji" class="result-emoji">🏆</div>
+      <h2 id="rs"></h2>
+      <p id="msg" class="muted"></p>
+      <button id="re" class="btn primary">Take Another Quiz</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
